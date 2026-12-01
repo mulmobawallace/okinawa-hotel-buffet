@@ -231,6 +231,66 @@ window.BUFFETS = [
     description: "名護のリゾートホテルのブッフェ＆グリル。冬〜春はいちごを使ったフェアとクリスマス限定のローストチキン。",
     source: "https://ryukyushimpo.jp/prtimes/entry-5598630.html",
     checked: "2026-11-30"
+  },
+  {
+    id: "rihga-royal-dining19",
+    hotel: "リーガロイヤルグラン沖縄",
+    restaurant: "Dining 19（ナインティーン）",
+    area: "naha",
+    city: "那覇市泉崎（沖縄県庁前周辺）",
+    lat: null,
+    lng: null,
+    meals: ["breakfast", "lunch"],
+    prices: {
+      lunch: { adult: 3500, child: null },
+      dinner: null
+    },
+    priceNote: "ランチのハーフビュッフェ（メイン1品＋ビュッフェ）は平日3,500円〜、土日祝は4,500円（フリードリンク付き）。朝食ビュッフェは大人2,640円・6〜11歳1,790円。ディナーはコース・アラカルト（7,000円〜）",
+    hours: "朝食 7:00〜10:00／ランチ 12:00〜14:00／ディナー 18:00〜20:30（LO）",
+    tags: ["ハーフビュッフェ", "ローストビーフ", "県庁前", "フリードリンク"],
+    description: "ホテル最上階のレストラン。平日はメインを選べるハーフビュッフェランチ、土日祝はフリードリンク付きのランチ。",
+    source: "https://restaurant.ikyu.com/102050/plan11708098/",
+    checked: "2026-12-01"
+  },
+  {
+    id: "twinline-yanbaru-session",
+    hotel: "TWIN-LINE HOTEL YANBARU OKINAWA JAPAN（ツインラインホテル やんばる）",
+    restaurant: "琉球やんばるダイニング セッション",
+    area: "north",
+    city: "名護市幸喜",
+    lat: null,
+    lng: null,
+    meals: ["breakfast", "dinner"],
+    prices: {
+      lunch: null,
+      dinner: { adult: 4950, child: 2970 }
+    },
+    priceNote: "ディナーブッフェ 大人4,950円・4〜12歳2,970円（税込・4歳未満無料）。朝食ブッフェ 大人1,650円・4〜12歳1,100円。夏の期間限定プロモーション（2026年7〜10月）の料金と同額",
+    hours: "朝食 6:30〜10:00（LO 9:30）／ディナー 18:00〜21:30（LO 21:00）・不定休",
+    tags: ["ディナーブッフェ", "生演奏・三線ライブ", "西海岸", "子連れOK"],
+    description: "1階のダイニング。ディナーはブッフェ形式で、18:30と19:45に三線の生演奏がある。",
+    source: "https://www.okinawastory.jp/gourmet/600015569",
+    checked: "2026-12-01"
+  },
+  {
+    id: "lit-nakijin-kariyun",
+    hotel: "Lit Hotel NAKIJIN（リットホテル今帰仁）",
+    restaurant: "kariyun（カリユン）",
+    area: "north",
+    city: "今帰仁村平敷",
+    lat: null,
+    lng: null,
+    meals: ["breakfast", "dinner"],
+    prices: {
+      lunch: null,
+      dinner: { adult: 5000, child: null }
+    },
+    priceNote: "ディナーは90分制の食べ放題・飲み放題（アルコール含む）で大人5,000円（税込）。小学生以下の料金は未確認。掲載により4,000〜6,000円の目安もあり",
+    hours: "朝食 7:00〜10:00／ディナー 17:30〜22:00（LO 21:30）・定休日なし",
+    tags: ["沖縄料理ビュッフェ", "アグー豚しゃぶしゃぶ", "飲み放題込み", "北部"],
+    description: "沖縄料理のビュッフェ。アグー豚のしゃぶしゃぶを含む食べ放題で、アルコールも飲み放題に含まれる。",
+    source: "https://r.gnavi.co.jp/ew9jc6c20000/",
+    checked: "2026-12-01"
   }
 ];
 

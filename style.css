@@ -24,10 +24,13 @@ body {
 /* ---------- Hero ---------- */
 .hero {
   position: relative;
-  background: linear-gradient(160deg, var(--sea-deep) 0%, var(--sea) 60%, #36b3b0 100%);
+  background:
+    linear-gradient(180deg, rgba(8, 48, 80, .18) 0%, rgba(8, 48, 80, 0) 55%, rgba(8, 48, 80, .22) 100%),
+    #2a8fc9 url("hero-bg.svg") center bottom / cover no-repeat;
   color: #fff;
   padding: 64px 16px 96px;
   text-align: center;
+  text-shadow: 0 1px 12px rgba(10, 50, 80, .35);
 }
 .hero-inner { max-width: 760px; margin: 0 auto; }
 .eyebrow { letter-spacing: .25em; font-size: 12px; opacity: .8; margin: 0 0 8px; }

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://buffet.okinawa-smz.com/sitemap.xml

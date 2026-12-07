@@ -79,7 +79,7 @@
   }
 
   function card(b) {
-    const search = "https://www.google.com/search?q=" + encodeURIComponent(`${b.hotel} ${b.restaurant} ブッフェ`);
+    const search = "https://www.google.com/search?q=" + encodeURIComponent(`${b.hotel} ${b.restaurant} ビュッフェ`);
     const mealBadges = b.meals.map((m) => `<span class="badge meal">${MEALS[m]}</span>`).join("");
     const prices = ["lunch", "dinner"]
       .filter((m) => b.meals.includes(m))
@@ -110,10 +110,10 @@
 
   function render() {
     const list = sorted(data.filter(matches));
-    $("count").textContent = `${list.length}件のブッフェが見つかりました（全${data.length}件）`;
+    $("count").textContent = `${list.length}件のビュッフェが見つかりました（全${data.length}件）`;
     $("list").innerHTML = list.length
       ? list.map(card).join("")
-      : `<p class="empty">条件に合うブッフェが見つかりませんでした。条件をゆるめてみてください。</p>`;
+      : `<p class="empty">条件に合うビュッフェが見つかりませんでした。条件をゆるめてみてください。</p>`;
     if (window.BuffetMap) window.BuffetMap.update(list);
   }
 

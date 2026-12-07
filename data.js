@@ -34,12 +34,12 @@ window.BUFFETS = [
       lunch: { adult: 4400, child: 2700 },
       dinner: null
     },
-    priceNote: "土日祝ランチ・90分制／大人4,400円〜、小人2,700円〜、幼児1,000円〜（税込）。2026年12月30日〜2027年1月3日は年末年始ブッフェ（ランチ大人5,000円、ディナー大人10,000円・フリードリンク付、1/1・2は朝食ブッフェ大人4,500円）",
-    hours: "土日祝ランチ",
+    priceNote: "土日祝ランチのフルブッフェ大人4,400円・6〜12歳2,700円・4〜5歳1,000円（税サ込・90分制）。平日はプリフィクス式のハーフブッフェ大人3,850円（2026年11月1日〜2027年1月29日の冬メニュー）。12月23〜25日はクリスマスランチブッフェ大人5,000円。2026年12月30日〜2027年1月3日は年末年始ブッフェ（ランチ大人5,000円、ディナー大人10,000円・フリードリンク付、1/1・2は朝食ブッフェ大人4,500円）",
+    hours: "ランチ 11:30〜15:00（L.O.14:00）",
     tags: ["駅近", "ローストビーフ", "期間限定フェアあり", "県産食材"],
-    description: "7階のオールデイダイニング。週末ランチのほか、年末年始（12/30〜1/3）は初開催のディナーブッフェも予定。",
-    source: "https://ryukyushimpo.jp/prtimes/entry-5594816.html",
-    checked: "2026-11-30"
+    description: "7階のオールデイダイニング。冬は地中海料理に県産食材を合わせたランチで、年末年始（12/30〜1/3）は初開催のディナーブッフェも予定。",
+    source: "https://ryukyushimpo.jp/prtimes/entry-5576731.html",
+    checked: "2026-12-07"
   },
   {
     id: "harborview-printemps",
@@ -71,15 +71,15 @@ window.BUFFETS = [
     lng: 127.68389,
     meals: ["lunch", "dinner"],
     prices: {
-      lunch: { adult: 3800, child: null },
+      lunch: { adult: 3800, child: 1900 },
       dinner: { adult: 5000, child: null }
     },
-    priceNote: "平日ランチ大人3,800円（税サ込・90分制・6歳未満無料／一休 2026年11月時点）。ディナー5,000円〜は予約サイトの目安で、公式ページではディナーはコース・アラカルト表記（ディナーブッフェの有無は要確認）。12月24・25日は7F THE OCEAN ROOMで30組限定クリスマスファミリーブッフェ（大人8,500円・フリードリンク付）",
+    priceNote: "ランチ平日大人3,800円・土日祝3,900円、子ども（6歳〜小学生）平日1,900円・土日祝1,950円（税込／TableCheck 2026年12月時点。6歳未満無料）。ディナー5,000円〜は予約サイトの目安で、公式ページではディナーはコース・アラカルト表記（ディナーブッフェの有無は要確認）。12月24・25日は7F THE OCEAN ROOMで30組限定クリスマスファミリーブッフェ（大人8,500円・フリードリンク付）",
     hours: "ランチ 11:30〜15:30（L.O.14:00）／ディナー 17:00〜22:00（L.O.21:00）（公式サイト）",
     tags: ["オールデイブッフェ", "世界の料理", "駐車場あり"],
     description: "世界各国の料理が並ぶオールデイブッフェ。ブッフェに加えてオーダー式の料理も選べる。",
-    source: "https://southgatehotel.jp/restaurant/the-sail-kitchen",
-    checked: "2026-11-30"
+    source: "https://www.tablecheck.com/ja/southgatehotel-thesailkitchen",
+    checked: "2026-12-07"
   },
   {
     id: "prince-ginowan-jinon",
@@ -94,12 +94,12 @@ window.BUFFETS = [
       lunch: { adult: 3900, child: 1900 },
       dinner: { adult: 5500, child: 2700 }
     },
-    priceNote: "2026年11月28日〜2027年2月8日「冬の美食 -Winter Harmony-」：ランチ平日大人3,900円・土休日4,500円、ディナー平日5,500円・土休日6,000円（税・サ込）。12月24・25日はクリスマスブッフェ（ディナー大人7,000円・90分制）、12/31〜1/3は特別料金",
-    hours: "ランチ 11:30〜15:00／ディナー 17:30〜21:30",
+    priceNote: "2026年11月28日〜2027年2月8日「冬の美食 -Winter Harmony-」：ランチ平日大人3,900円・土休日4,500円、ディナー平日5,500円・土休日6,000円（税・サ込）。12月24・25日はクリスマスブッフェ（ディナー大人7,000円・90分制）、12/31〜1/3は特別料金。2027年1月12〜14日は設備点検のため営業時間変更",
+    hours: "ランチ 11:30〜15:00（L.O.14:30）／ディナー 17:30〜21:30（L.O.21:00）",
     tags: ["オーシャンビュー", "季節フェア", "県産食材"],
     description: "季節ごとにテーマを変えるブッフェフェアを開催。冬は「Winter Harmony」、クリスマス2日間は特別ブッフェ。",
     source: "https://www.princehotels.co.jp/ginowan/plan/jinon/2026season-buffet_winter",
-    checked: "2026-11-30"
+    checked: "2026-12-07"
   },
   {
     id: "hilton-chatan",
@@ -139,7 +139,7 @@ window.BUFFETS = [
     tags: ["琉球料理", "ショーあり", "リゾート"],
     description: "琉球料理を中心にしたディナーブッフェ。伝統芸能ショーとセットで楽しめる。",
     source: "https://www.tablecheck.com/ja/anaintercontinental-manza-orchid",
-    checked: "2026-11-30"
+    checked: "2026-12-07"
   },
   {
     id: "sheraton-sunmarina",
@@ -154,29 +154,52 @@ window.BUFFETS = [
       lunch: { adult: 3800, child: 1800 },
       dinner: null
     },
-    priceNote: "2026年10月3日〜12月27日の土日祝「九州うまかフェア」ホリデーランチ：11〜12月は大人3,800円・小人1,800円・幼児1,000円（税サ込）。12月30日〜1月2日は年末年始ディナーブッフェ（料金未確認）",
-    hours: "土日祝ランチ 11:30〜15:00（最終入店14:00）",
+    priceNote: "2026年10月3日〜12月27日の土日祝「九州うまかフェア」ホリデーランチ：11〜12月は大人3,800円・小人1,800円・幼児1,000円（税サ込）。12月30日〜2027年1月2日は年末年始ディナーブッフェ 大人8,000円・6〜12歳4,800円・5歳以下無料。2027年1月9日〜4月25日の土日祝ランチは北海道フェア（大人4,500円）、1月3日〜3月14日の金土日ほかディナーは「あぐー豚と島野菜フェア」（大人6,700円・6〜12歳3,300円）（いずれも税サ込）",
+    hours: "土日祝ランチ 11:30〜15:00（最終入店14:00）／特別ディナー 17:30〜21:00（最終入店20:00）",
     tags: ["リゾート", "ビーチ", "週末限定"],
-    description: "ビーチ目の前のリゾート。週末・祝日のランチブッフェは12月27日まで九州うまかフェア。",
-    source: "https://ryukyushimpo.jp/prtimes/entry-5493723.html",
-    checked: "2026-11-30"
+    description: "ビーチ目の前のリゾート。週末・祝日のランチブッフェは12月27日まで九州うまかフェア、年末年始と2027年1月からはディナーブッフェも開催。",
+    source: "https://ryukyushimpo.jp/prtimes/entry-5607081.html",
+    checked: "2026-12-07"
   },
   {
     id: "renaissance-okinawa",
     hotel: "ルネッサンス リゾート オキナワ",
-    restaurant: "",
+    restaurant: "セイルフィッシュカフェ",
     area: "west",
     city: "恩納村",
     lat: 26.43534,
     lng: 127.78845,
-    meals: ["dinner"],
-    prices: { lunch: null, dinner: null },
-    priceNote: "料金は要確認（過去の期間限定開催時は大人6,000円）",
-    hours: "",
+    meals: ["lunch", "dinner"],
+    prices: {
+      lunch: { adult: 3500, child: 1750 },
+      dinner: { adult: 6000, child: 3000 }
+    },
+    priceNote: "リゾートランチブッフェ 大人3,500円・シニア（65歳〜）3,150円・小学生1,750円・3〜5歳1,050円、ディナー「The Buffet〜地中海＆琉球フュージョン〜」大人6,000円・小学生3,000円・3〜5歳1,800円（税・サ込／2026年12月 公式サイト）",
+    hours: "ランチ 11:30〜14:30／ディナー 17:30〜21:30（水曜はランチのみ）",
     tags: ["琉球芸能", "子連れOK", "リゾート"],
-    description: "「琉球の宴×The Buffet」として伝統芸能とブッフェを一緒に楽しめるディナーを展開。",
-    source: "https://kids.rurubu.jp/article/81713/",
-    checked: "2026-11-11"
+    description: "オールデイダイニングのブッフェ。ディナーは地中海と琉球の料理を組み合わせ、2027年3月まで火・木・土に琉球芸能のエンターテインメントもある。",
+    source: "https://renaissance-okinawa.com/restaurant/sailfishcafe/",
+    checked: "2026-12-07"
+  },
+  {
+    id: "renaissance-fourseasons",
+    hotel: "ルネッサンス リゾート オキナワ",
+    restaurant: "フォーシーズン",
+    area: "west",
+    city: "恩納村",
+    lat: 26.43534,
+    lng: 127.78845,
+    meals: ["lunch"],
+    prices: {
+      lunch: { adult: 4300, child: 2150 },
+      dinner: null
+    },
+    priceNote: "土・日曜のランチブッフェ 大人4,300円・小学生2,150円・3〜5歳1,300円（税・サ込／2026年12月 公式サイト）。ディナーはブッフェではない",
+    hours: "土日ランチ 12:00〜14:30",
+    tags: ["週末限定", "フレンチ", "鉄板焼", "オーシャンビュー"],
+    description: "2026年4月にリニューアルしたフレンチ＆鉄板焼レストラン。週末はランチブッフェとして営業。",
+    source: "https://renaissance-okinawa.com/pages/restaurants-lunch",
+    checked: "2026-12-07"
   },
   {
     id: "doubletree-chatan-matiila",
@@ -208,12 +231,12 @@ window.BUFFETS = [
     lng: 127.71063,
     meals: ["lunch", "dinner"],
     prices: { lunch: null, dinner: null },
-    priceNote: "2026年10月1日〜12月31日「World Celebration Buffet」開催中。料金は公式で確認してください",
-    hours: "",
+    priceNote: "2026年10月1日〜12月31日「World Celebration Buffet」開催中（通常料金は未確認）。12月23〜25日はクリスマスブッフェ：ランチ大人4,800円・6〜12歳2,160円、ディナー大人6,800円・6〜12歳3,060円（5歳以下無料。12/13までの一休予約で大人10%オフ。24・25日ディナーは2部制各100分）",
+    hours: "ランチ 11:30〜15:00（L.O.14:30）／ディナー 18:00〜21:30（L.O.21:00）",
     tags: ["首里城", "世界の料理", "期間限定フェアあり"],
     description: "首里城近くのホテルのブッフェレストラン。12月末まで世界の料理をテーマにしたランチ＆ディナーブッフェ。",
-    source: "https://ryukyushimpo.jp/prtimes/entry-5522596.html",
-    checked: "2026-11-30"
+    source: "https://restaurant.ikyu.com/108578/plan12895162",
+    checked: "2026-12-07"
   },
   {
     id: "oriental-okinawa-qwachi",
@@ -224,22 +247,25 @@ window.BUFFETS = [
     lat: 26.5302,
     lng: 127.93292,
     meals: ["lunch", "dinner"],
-    prices: { lunch: null, dinner: null },
-    priceNote: "2026年12月11日〜2027年3月11日はストロベリーフェア（料金は税・サ込の設定、金額は公式で確認してください）",
+    prices: {
+      lunch: { adult: 3500, child: 1750 },
+      dinner: { adult: 7500, child: 3750 }
+    },
+    priceNote: "ランチ大人3,500円・7〜12歳1,750円・3〜6歳800円（当日予約。1〜2週間前予約で割引あり）、ディナー大人7,500円・7〜12歳3,750円・3〜6歳1,750円（宿泊者以外の料金。いずれも税サ込／TableCheck 2026年12月時点）。12月11日〜2027年3月11日はストロベリーフェア（フェア料金は未確認）。12月24・25日はカニ食べ放題付きクリスマスランチ大人5,500円、Xmasディナー大人6,000円〜（90分制）",
     hours: "ランチ 11:30〜14:30（L.O.14:00）／ディナー 18:00〜21:30（L.O.21:00）",
     tags: ["リゾート", "グリル", "いちごフェア"],
     description: "名護のリゾートホテルのブッフェ＆グリル。冬〜春はいちごを使ったフェアとクリスマス限定のローストチキン。",
-    source: "https://ryukyushimpo.jp/prtimes/entry-5598630.html",
-    checked: "2026-11-30"
+    source: "https://www.tablecheck.com/ja/shops/okinawa-oriental-hotels-qwachi/reserve",
+    checked: "2026-12-07"
   },
   {
     id: "rihga-royal-dining19",
     hotel: "リーガロイヤルグラン沖縄",
     restaurant: "Dining 19（ナインティーン）",
     area: "naha",
-    city: "那覇市泉崎（沖縄県庁前周辺）",
-    lat: null,
-    lng: null,
+    city: "那覇市旭町（旭橋駅直結）",
+    lat: 26.21036,
+    lng: 127.67564,
     meals: ["breakfast", "lunch"],
     prices: {
       lunch: { adult: 3500, child: null },
@@ -258,8 +284,8 @@ window.BUFFETS = [
     restaurant: "琉球やんばるダイニング セッション",
     area: "north",
     city: "名護市幸喜",
-    lat: null,
-    lng: null,
+    lat: 26.53512,
+    lng: 127.94971,
     meals: ["breakfast", "dinner"],
     prices: {
       lunch: null,
@@ -291,6 +317,23 @@ window.BUFFETS = [
     description: "沖縄料理のビュッフェ。アグー豚のしゃぶしゃぶを含む食べ放題で、アルコールも飲み放題に含まれる。",
     source: "https://r.gnavi.co.jp/ew9jc6c20000/",
     checked: "2026-12-01"
+  },
+  {
+    id: "southernbeach-reir",
+    hotel: "サザンビーチホテル＆リゾート沖縄",
+    restaurant: "レイール",
+    area: "south",
+    city: "糸満市西崎町（美々ビーチいとまん隣接）",
+    lat: 26.13199,
+    lng: 127.65294,
+    meals: ["lunch", "dinner"],
+    prices: { lunch: null, dinner: null },
+    priceNote: "2026年12月1日〜2027年2月28日「ウィンターブッフェ〜ルージュ〜」開催（料金は税・サ込の設定、3歳以下無料。金額は公式で確認してください）。12月1〜30日のディナーはボイルズワイガニ食べ放題付き、12月18〜25日はクリスマスメニュー",
+    hours: "",
+    tags: ["オーシャンビュー", "カニ食べ放題", "期間限定フェアあり", "ビーチ"],
+    description: "2階のオーシャンビューレストラン。冬は「赤」がテーマのランチ＆ディナーブッフェで、12/24・25はマジックとジャズのステージもある。",
+    source: "https://ryukyushimpo.jp/prtimes/entry-5595631.html",
+    checked: "2026-12-07"
   }
 ];
 

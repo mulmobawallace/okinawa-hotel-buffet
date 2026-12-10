@@ -334,6 +334,46 @@ window.BUFFETS = [
     description: "2階のオーシャンビューレストラン。冬は「赤」がテーマのランチ＆ディナービュッフェで、12/24・25はマジックとジャズのステージもある。",
     source: "https://ryukyushimpo.jp/prtimes/entry-5595631.html",
     checked: "2026-12-07"
+  },
+  {
+    id: "laguna-garden-paseo",
+    hotel: "ラグナガーデンホテル",
+    restaurant: "パセオガーデン",
+    area: "central",
+    city: "宜野湾市真志喜",
+    lat: 26.28056,
+    lng: 127.73828,
+    meals: ["lunch"],
+    prices: {
+      lunch: { adult: 3000, child: 1500 },
+      dinner: null
+    },
+    priceNote: "欧州＆中華ランチブッフェ。平日 大人3,000円・小人（6〜12歳）1,500円、土日祝 大人3,500円・小人1,750円、幼児（4・5歳）600円。公式ページに営業時間・適用期間の記載なし",
+    hours: "",
+    tags: ["ライブキッチン", "ピザ・パスタ", "宜野湾", "子連れOK"],
+    description: "ホテル1階のレストラン。ライブキッチンやピザ、パスタ、カレーなどの欧風・中華料理が並ぶランチブッフェ。",
+    source: "https://www.laguna-garden.jp/restaurants/menu/1531/",
+    checked: "2026-12-10"
+  },
+  {
+    id: "laguna-garden-annon",
+    hotel: "ラグナガーデンホテル",
+    restaurant: "和琉ダイニングあんのん",
+    area: "central",
+    city: "宜野湾市真志喜",
+    lat: 26.28056,
+    lng: 127.73828,
+    meals: ["lunch"],
+    prices: {
+      lunch: { adult: 3000, child: 1500 },
+      dinner: null
+    },
+    priceNote: "和食ランチブッフェ。平日 大人3,000円・小人（6〜12歳）1,500円、土日祝 大人3,500円・小人1,750円、幼児（4・5歳）600円。適用期間の記載なし",
+    hours: "ランチ 11:30〜14:30（公式ページ）／ディナー 17:30〜21:30（最終入店20:30、金・土のみ営業、三線ライブ金・土）",
+    tags: ["握り寿司", "天ぷら", "しゃぶしゃぶ", "沖縄料理", "宜野湾"],
+    description: "握り寿司、天ぷら、しゃぶしゃぶ、おばんざいなど和食と沖縄料理のランチブッフェ。金・土曜のディナーでは三線ライブがある。",
+    source: "https://www.laguna-garden.jp/restaurants/annon/",
+    checked: "2026-12-10"
   }
 ];
 

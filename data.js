@@ -744,13 +744,13 @@ window.BUFFETS = [
     lat: 26.176284,
     lng: 127.641466,
     meals: ["lunch", "dinner"],
-    prices: { lunch: null, dinner: null },
-    priceNote: "料金は公式未確認（ちゅらとく掲載の昼4,000円〜・夜5,700円〜は要確認）。ランチは平日スパークリング、土日祝は赤白ワイン・ビールの飲み放題が付くプランあり",
-    hours: "ランチ 11:30〜15:00（LO 14:30）／ディナー 18:00〜21:30",
+    prices: { lunch: { adult: 4000, child: null }, dinner: { adult: 5700, child: null } },
+    priceNote: "ちゅらとく掲載（2026-12-01〜2027-01-31）。ランチ「豪華ビュッフェ」「冬の食材ランチビュッフェ」は大人4,000円〜（WEB予約3,400円〜）。12/30〜1/3は年末年始限定ビュッフェ4,500円〜（WEB3,900円〜）、90分2部制。ディナーは5,700円〜（プレミアムディナー）。子ども料金は未掲載。公式未確認",
+    hours: "ランチ 11:30〜15:00（LO 14:30）／ディナー 18:00〜21:30（LO 21:00）",
     tags: ["黒毛和牛ステーキ", "イセエビ鉄板焼き", "ホテル1階"],
-    description: "ホテル1階のダイニング。黒毛和牛ステーキやイセエビの鉄板焼きが並ぶランチビュッフェ（2025年8月〜）。",
-    source: "https://www.gltjp.com/ja/directory/item/16159/",
-    checked: "2026-12-14"
+    description: "ホテル1階「OCEAN DINING 風庭」。冬の食材を使ったランチビュッフェ（12/1〜1/31、年末年始は限定ビュッフェ）とディナーのプランを掲載中。",
+    source: "https://www.churatoku.net/restaurant/details/event_list.aspx?hotel_num=2315&rstid=1233",
+    checked: "2026-12-15"
   },
   {
     id: "aquasense-chinese-bonfire",
@@ -846,8 +846,8 @@ window.BUFFETS = [
     lat: 26.218567,
     lng: 127.693721,
     meals: ["breakfast", "lunch"],
-    prices: { lunch: null, dinner: null },
-    priceNote: "ランチビュッフェの料金・期間は未確認（2026年1月以降はチャコールグリルワゴンのフルビュッフェを案内する記事あり）。朝食 7:00〜10:30",
+    prices: { lunch: { adult: 3500, child: 1750 } },
+    priceNote: "公式（2026-12-15確認・税込）。ランチビュッフェは平日3,500円、土日祝4,000円（子ども6〜12歳は平日1,750円・土日祝2,000円、5歳以下無料）。朝食ビュッフェ7:00〜10:30は大人2,800円・6〜12歳1,400円。年末年始スペシャルランチ（12/30〜1/3）は内容・料金未確認",
     hours: "朝食 7:00〜10:30（LO 10:00）／ランチ 12:00〜15:00（LO 14:30）",
     tags: ["炭火グリル", "ビアダイニング"],
     description: "ビアダイニング。炭火焼きのワゴンを含むブッフェ形式の食事。",
@@ -863,13 +863,13 @@ window.BUFFETS = [
     lat: 26.2156903,
     lng: 127.6860214,
     meals: ["lunch"],
-    prices: { lunch: null, dinner: null },
-    priceNote: "料金は未確認（テーマは2か月ごとに変わる。過去の記事は古いため参考外）。子ども向けのプレート1,500円（事前予約制）",
+    prices: { lunch: { adult: 3800, child: 1000 } },
+    priceNote: "公式（2026-12-15確認・税込/サ込）。現テーマ「フランスフェア」2026/11/1〜12/31。大人は平日3,800円・土日祝4,500円（90分制、One Harmony会員は各3,420円・4,050円）。小学生1,000円、幼児（4歳以上）500円、シニア（65歳以上）平日3,300円・土日祝4,000円。12/19〜25は一部クリスマス仕様",
     hours: "ランチ 11:30〜14:30（LO 14:00）・年中無休",
     tags: ["ランチバイキング", "テーマ変更"],
-    description: "洋食レストラン「ボナペティ」のランチバイキング。世界各国のテーマで展開。",
-    source: "https://www.tablecheck.com/ja/naha-jalcity-bonappetit/reserve/experiences",
-    checked: "2026-12-14"
+    description: "レストラン「ボナペティ」のランチバイキング。現在は「フランスフェア」（〜12/31）。テーマは数か月ごとに変わる。",
+    source: "https://www.naha.jalcity.co.jp/6782/",
+    checked: "2026-12-15"
   },
   {
     id: "kahu-fucha-the-orange",
@@ -1000,12 +1000,12 @@ window.BUFFETS = [
     lng: 127.6526423,
     meals: ["lunch"],
     prices: { lunch: null, dinner: null },
-    priceNote: "ランチは週替わりのバイキング。料金は未確認（ちゅらとく掲載は2,500円〜・WEB 2,250円〜、要確認）。定休日は火・水（第三者掲載）",
-    hours: "ランチ 11:30〜14:30（第三者掲載）",
-    tags: ["週替わりランチ", "バイキング", "オーシャンビュー"],
-    description: "琉球料理の「土煌（ドコウ）」豊崎店。12mのバイキングコーナーと旬の食材の週替わりランチ。",
-    source: "https://r.gnavi.co.jp/f263402/",
-    checked: "2026-12-14"
+    priceNote: "ランチバイキングは月ごとの案内（公式の11月・12月ランチPDF）。料金はPDFが読めず未確認（ちゅらとく掲載は2,500円〜・WEB 2,250円〜、要確認）。定休日は火・水",
+    hours: "ランチ 11:30〜14:30（LO 14:00）／ディナー 17:00〜21:00（LO 20:30、月火水は要予約）・定休日 火・水（公式）",
+    tags: ["月替わりランチ", "バイキング", "オーシャンビュー"],
+    description: "ホテルグランビューガーデン沖縄1階「土煌（ドコウ）」のランチバイキング。毎月メニューが変わる（月別PDFで案内）。",
+    source: "https://granview.co.jp/garden-okinawa/restaurant.html",
+    checked: "2026-12-15"
   }
 ];
 

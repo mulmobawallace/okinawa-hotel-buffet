@@ -89,7 +89,7 @@
       <article class="card" id="${esc(b.id)}" data-area="${esc(b.area)}">
         <div class="card-body">
           <div class="meta"><span class="badge">${esc(AREAS[b.area])}</span>${mealBadges}</div>
-          <h3>${esc(b.hotel)}</h3>
+          <h3><a class="card-title-link" href="hotel/${esc(b.id)}/">${esc(b.hotel)}</a></h3>
           ${b.restaurant ? `<p class="restaurant">${esc(b.restaurant)}</p>` : ""}
           <p class="city">📍 ${esc(b.city)}${b.hours ? `　🕒 ${esc(b.hours)}` : ""}</p>
           <p class="desc">${esc(b.description)}</p>
@@ -100,6 +100,7 @@
         <div class="card-foot">
           <span>確認日 ${esc(b.checked)}</span>
           <span class="links">
+            <a class="detail-link" href="hotel/${esc(b.id)}/">詳しく見る</a>
             ${typeof b.lat === "number" ? `<button type="button" class="map-link" data-map="${esc(b.id)}">地図</button>` : ""}
             ${b.source ? `<a href="${esc(b.source)}" target="_blank" rel="noopener">出典</a>` : ""}
             <a href="${search}" target="_blank" rel="noopener">最新情報を検索</a>

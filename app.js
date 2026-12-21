@@ -12,6 +12,8 @@
   const yen = (n) => n.toLocaleString("ja-JP") + "円";
   const esc = (s) =>
     String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  // 出典リンクは https のURLだけ許可（javascript: などを防ぐ）
+  const safeUrl = (u) => (/^https:\/\//.test(String(u || "")) ? esc(u) : "");
 
   // 大人料金の最安値（ランチ・ディナーのうち判明しているもの）
   function minAdult(b) {
@@ -102,7 +104,7 @@
           <span class="links">
             <a class="detail-link" href="hotel/${esc(b.id)}/">詳しく見る</a>
             ${typeof b.lat === "number" ? `<button type="button" class="map-link" data-map="${esc(b.id)}">地図</button>` : ""}
-            ${b.source ? `<a href="${esc(b.source)}" target="_blank" rel="noopener">出典</a>` : ""}
+            ${safeUrl(b.source) ? `<a href="${safeUrl(b.source)}" target="_blank" rel="noopener">出典</a>` : ""}
             <a href="${search}" target="_blank" rel="noopener">最新情報を検索</a>
           </span>
         </div>

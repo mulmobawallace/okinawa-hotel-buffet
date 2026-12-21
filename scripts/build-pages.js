@@ -44,6 +44,8 @@ DATA.forEach((b, i) => {
   if (!Array.isArray(b.meals)) errors.push(`${where}: meals が配列ではありません`);
   if (!Array.isArray(b.tags)) errors.push(`${where}: tags が配列ではありません`);
   if (!b.prices) errors.push(`${where}: prices がありません`);
+  if (b.checked && !/^\d{4}-\d{2}-\d{2}$/.test(b.checked)) errors.push(`${where}: checked は YYYY-MM-DD の形式にしてください（${b.checked}）`);
+  if (b.source && !/^https:\/\//.test(b.source)) errors.push(`${where}: source は https:// で始まるURLにしてください（${b.source}）`);
 });
 if (errors.length) {
   console.error("data.js に問題があるため、ページを生成しませんでした:\n- " + errors.join("\n- "));
@@ -53,6 +55,9 @@ if (errors.length) {
 // ---------- 共通の小物 ----------
 const esc = (s) =>
   String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// 出典リンクは https のURLだけ許可（javascript: などを防ぐ）
+const safeUrl = (u) => (/^https:\/\//.test(String(u || "")) ? esc(u) : "");
+const GENERATED_MARK = "scripts/build-pages.js が data.js から自動生成";
 const yen = (n) => n.toLocaleString("ja-JP") + "円";
 const pageUrl = (b) => `${SITE}/${PAGE_DIR}/${b.id}/`;
 const areaSort = (a, b) => AREA_ORDER.indexOf(a.area) - AREA_ORDER.indexOf(b.area);
@@ -225,7 +230,7 @@ ${jsonLd(b)}
       </section>
 
       <div class="d-actions">
-        ${b.source ? `<a class="d-btn" href="${esc(b.source)}" target="_blank" rel="noopener">情報元（出典）を見る</a>` : ""}
+        ${safeUrl(b.source) ? `<a class="d-btn" href="${safeUrl(b.source)}" target="_blank" rel="noopener">情報元（出典）を見る</a>` : ""}
         <a class="d-btn ghost" href="${esc(gmap)}" target="_blank" rel="noopener">Googleマップで開く</a>
         <a class="d-btn ghost" href="${esc(search)}" target="_blank" rel="noopener">最新情報を検索</a>
       </div>
@@ -274,7 +279,7 @@ function updateIndex() {
     console.error("index.html に <!-- BUILD:HOTEL-LIST --> の目印が見つかりません。");
     process.exit(1);
   }
-  const next = html.replace(re, hotelListHtml());
+  const next = html.replace(re, () => hotelListHtml());
   if (next !== html) fs.writeFileSync(file, next);
 }
 
@@ -288,7 +293,7 @@ function sitemap() {
   return `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${urls
-  .map((u) => `  <url>\n    <loc>${u.loc}</loc>${u.lastmod ? `\n    <lastmod>${u.lastmod}</lastmod>` : ""}\n  </url>`)
+  .map((u) => `  <url>\n    <loc>${esc(u.loc)}</loc>${u.lastmod ? `\n    <lastmod>${esc(u.lastmod)}</lastmod>` : ""}\n  </url>`)
   .join("\n")}
 </urlset>
 `;
@@ -300,10 +305,17 @@ fs.mkdirSync(pagesRoot, { recursive: true });
 
 const ids = new Set(DATA.map((b) => b.id));
 let removed = 0;
+// 削除は「このスクリプトが生成したページ」だけに限定する（手で置いたファイルは消さない）
 for (const name of fs.readdirSync(pagesRoot)) {
-  if (!ids.has(name)) {
-    fs.rmSync(path.join(pagesRoot, name), { recursive: true, force: true });
+  if (ids.has(name)) continue;
+  const dir = path.join(pagesRoot, name);
+  const indexFile = path.join(dir, "index.html");
+  const generated = fs.existsSync(indexFile) && fs.readFileSync(indexFile, "utf8").includes(GENERATED_MARK);
+  if (generated && fs.readdirSync(dir).every((f) => f === "index.html")) {
+    fs.rmSync(dir, { recursive: true, force: true });
     removed++;
+  } else {
+    console.warn(`スキップ: hotel/${name} は生成ファイルではないため削除しませんでした`);
   }
 }
 
